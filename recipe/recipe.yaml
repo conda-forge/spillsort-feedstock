@@ -13,7 +13,7 @@ source:
   sha256: 1d99809e94360f4b2e1ad4122c9c6899c5d35d064932b4adeb9db420ba886315
 
 build:
-  number: 0
+  number: 1
   skip: is_abi3 and not is_python_min
   python:
     version_independent: ${{ true if is_abi3 }}
